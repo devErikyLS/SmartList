@@ -1,7 +1,7 @@
 <div align="center">
 
 # **Eriky Lima Santos**  
-📧 *eriky.lima@academico.ifpb.edu.br*
+📧 *erikylimas2@gmail.com*
 
 </div>
 
